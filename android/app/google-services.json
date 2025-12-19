@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "941203534530",
+    "project_id": "contactteles-ea231",
+    "storage_bucket": "contactteles-ea231.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:941203534530:android:d77b0ffe49d56bdc3b415b",
+        "android_client_info": {
+          "package_name": "com.example.contact_teles"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcWit3lZQlD4wGjTP9cDXf9mGWEFnulu8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
